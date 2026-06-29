@@ -1,0 +1,170 @@
+{
+  "projects": [
+    {
+      "id": "5c158b91-d260-4a1c-9da7-20d9ffe378ca",
+      "date": "2026-06-29T10:41:11.297Z",
+      "startupIdea": "ai fitness app for clg students",
+      "budget": "50000",
+      "targetAudience": "clg students",
+      "location": "India",
+      "industry": "Fitness",
+      "notes": "",
+      "plan": [
+        "Understand the startup idea and user constraints",
+        "Read memory for previous startup ideas",
+        "Select Market Fit, Competitor, Cost and Pitch tools",
+        "Run tools and collect structured results",
+        "Use LLM reasoning to generate final plan",
+        "Save the project to persistent memory"
+      ],
+      "toolsUsed": [
+        {
+          "toolName": "Market Fit Analyzer",
+          "whyNeeded": "Checks whether the idea has a clear problem, audience and demand before generating the business plan."
+        },
+        {
+          "toolName": "Cost Estimator",
+          "whyNeeded": "Estimates MVP cost and chooses a budget-friendly tech plan instead of blindly suggesting expensive features."
+        },
+        {
+          "toolName": "Competitor Research Tool",
+          "whyNeeded": "Simulates web research to identify alternatives, strengths, weaknesses and differentiation opportunities."
+        },
+        {
+          "toolName": "Pitch Deck Generator Tool",
+          "whyNeeded": "Turns the analysis into investor-style slide content for demo and presentation."
+        }
+      ],
+      "decisionLog": [
+        "Startup input detected, so agent started planning workflow.",
+        "Budget field provided, so Cost Estimator tool was selected.",
+        "Market/location field provided, so Competitor Research tool was selected.",
+        "Final report needed, so Pitch Deck Generator tool was selected.",
+        "No previous memory found, starting fresh."
+      ],
+      "result": {
+        "startupName": "FitGenius",
+        "tagline": "Transforming college students' fitness journeys with AI",
+        "ideaScore": 8.9,
+        "targetAudience": "College students in India",
+        "problem": "Limited access to affordable and effective fitness solutions for college students in India",
+        "solution": "An AI-powered fitness app that provides personalized workouts, nutrition plans, and progress tracking",
+        "competitors": [
+          "Fitness Market Leader",
+          "Local India Alternative",
+          "Global AI Tool",
+          "Manual/Offline Solution"
+        ],
+        "mvpFeatures": [
+          "Landing page",
+          "Waitlist",
+          "Core AI feature for personalized workouts"
+        ],
+        "techStack": [
+          "HTML/CSS/JS or React",
+          "Node.js + Express",
+          "Supabase/MongoDB",
+          "Groq/Gemini API",
+          "Razorpay for payments"
+        ],
+        "revenueModel": "Subscription-based with tiered pricing for premium features",
+        "marketingPlan": "Social media campaigns, influencer partnerships, and targeted online advertising",
+        "costEstimate": {
+          "toolName": "Cost Estimator",
+          "whyNeeded": "Estimates MVP cost and chooses a budget-friendly tech plan instead of blindly suggesting expensive features.",
+          "mvpCostEstimate": "₹15,000 - ₹60,000",
+          "monthlyOperatingCost": "₹1,000 - ₹6,000",
+          "freeAlternatives": [
+            "Vercel/Netlify free hosting",
+            "Supabase free tier",
+            "Google Forms for early validation",
+            "Canva for pitch assets"
+          ],
+          "suggestedTechStack": [
+            "HTML/CSS/JS or React",
+            "Node.js + Express",
+            "Supabase/MongoDB",
+            "Groq/Gemini API",
+            "Razorpay for payments"
+          ],
+          "note": "For Fitness, start with a landing page + waitlist + one core AI feature."
+        },
+        "risks": [
+          "Competition from established players",
+          "Technical challenges in developing AI features",
+          "Limited budget for marketing and user acquisition"
+        ],
+        "pivotSuggestion": "Focus on developing a strong community feature to encourage user engagement and retention",
+        "investorReview": "Strong potential for growth, but requires significant investment in marketing and user acquisition",
+        "pitchDeck": [
+          {
+            "title": "Problem",
+            "content": "Limited access to affordable and effective fitness solutions for college students in India"
+          },
+          {
+            "title": "Solution",
+            "content": "An AI-powered fitness app that provides personalized workouts, nutrition plans, and progress tracking"
+          },
+          {
+            "title": "Target Market",
+            "content": "College students in India"
+          },
+          {
+            "title": "Product",
+            "content": "Landing page, Waitlist, Core AI feature for personalized workouts"
+          },
+          {
+            "title": "Competition",
+            "content": "Existing tools are either costly, generic or not localized."
+          },
+          {
+            "title": "Revenue Model",
+            "content": "Subscription-based with tiered pricing for premium features"
+          },
+          {
+            "title": "Go-To-Market",
+            "content": "Social media campaigns, influencer partnerships, and targeted online advertising"
+          },
+          {
+            "title": "Roadmap",
+            "content": "MVP → beta users → feedback → premium launch."
+          }
+        ]
+      },
+      "pitchDeck": [
+        {
+          "title": "Problem",
+          "content": "Limited access to affordable and effective fitness solutions for college students in India"
+        },
+        {
+          "title": "Solution",
+          "content": "An AI-powered fitness app that provides personalized workouts, nutrition plans, and progress tracking"
+        },
+        {
+          "title": "Target Market",
+          "content": "College students in India"
+        },
+        {
+          "title": "Product",
+          "content": "Landing page, Waitlist, Core AI feature for personalized workouts"
+        },
+        {
+          "title": "Competition",
+          "content": "Existing tools are either costly, generic or not localized."
+        },
+        {
+          "title": "Revenue Model",
+          "content": "Subscription-based with tiered pricing for premium features"
+        },
+        {
+          "title": "Go-To-Market",
+          "content": "Social media campaigns, influencer partnerships, and targeted online advertising"
+        },
+        {
+          "title": "Roadmap",
+          "content": "MVP → beta users → feedback → premium launch."
+        }
+      ]
+    }
+  ]
+}
