@@ -1,6 +1,197 @@
 {
   "projects": [
     {
+      "id": "ea1b96ba-018e-4400-bcc2-4e54321eb2fb",
+      "date": "2026-06-29T11:20:51.624Z",
+      "startupIdea": "ai fitness app for students",
+      "budget": "50000",
+      "targetAudience": "clg students",
+      "location": "India",
+      "industry": "Fitness",
+      "notes": "",
+      "plan": [
+        "Understand the startup idea and user constraints",
+        "Read memory for previous startup ideas",
+        "Select Market Fit, Competitor, Cost and Pitch tools",
+        "Run tools and collect structured results",
+        "Use LLM reasoning to generate final plan",
+        "Save the project to persistent memory"
+      ],
+      "toolsUsed": [
+        {
+          "toolName": "Market Fit Analyzer",
+          "whyNeeded": "Checks whether the idea has a clear problem, audience and demand before generating the business plan."
+        },
+        {
+          "toolName": "Cost Estimator",
+          "whyNeeded": "Estimates MVP cost and chooses a budget-friendly tech plan instead of blindly suggesting expensive features."
+        },
+        {
+          "toolName": "Competitor Research Tool",
+          "whyNeeded": "Simulates web research to identify alternatives, strengths, weaknesses and differentiation opportunities."
+        },
+        {
+          "toolName": "Pitch Deck Generator Tool",
+          "whyNeeded": "Turns the analysis into investor-style slide content for demo and presentation."
+        }
+      ],
+      "decisionLog": [
+        "Startup input detected, so agent started planning workflow.",
+        "Budget field provided, so Cost Estimator tool was selected.",
+        "Market/location field provided, so Competitor Research tool was selected.",
+        "Final report needed, so Pitch Deck Generator tool was selected.",
+        "Previous memory found and used for context."
+      ],
+      "result": {
+        "startupName": "FitGenius",
+        "tagline": "Transforming fitness for Indian college students with AI",
+        "ideaScore": 8.9,
+        "targetAudience": "College students in India",
+        "problem": "Lack of affordable, localized, and beginner-friendly fitness solutions for Indian college students",
+        "solution": "An AI-powered fitness app that offers personalized workouts, nutrition plans, and motivation for Indian college students",
+        "competitors": [
+          {
+            "name": "Fitness Market Leader",
+            "strengths": "Strong brand and large user base",
+            "weaknesses": "Generic experience and expensive plans"
+          },
+          {
+            "name": "Local India Alternative",
+            "strengths": "Understands local audience",
+            "weaknesses": "Weak technology and poor design"
+          },
+          {
+            "name": "Global AI Tool",
+            "strengths": "Advanced AI features",
+            "weaknesses": "Not localized for Indian users or student budgets"
+          },
+          {
+            "name": "Manual/Offline Solution",
+            "strengths": "Trusted and familiar",
+            "weaknesses": "Slow, not scalable and hard to personalize"
+          }
+        ],
+        "mvpFeatures": [
+          {
+            "feature": "Landing page",
+            "description": "A simple landing page to showcase the app's features and benefits"
+          },
+          {
+            "feature": "Waitlist",
+            "description": "A waitlist to collect email addresses from interested users and build a community"
+          },
+          {
+            "feature": "Core AI feature",
+            "description": "A basic AI-powered feature to provide personalized workouts or nutrition plans"
+          }
+        ],
+        "techStack": [
+          "HTML/CSS/JS or React",
+          "Node.js + Express",
+          "Supabase/MongoDB",
+          "Groq/Gemini API",
+          "Razorpay for payments"
+        ],
+        "revenueModel": "Freemium model with in-app purchases for premium features and personalized coaching",
+        "marketingPlan": "Social media marketing, influencer partnerships, and content marketing to reach Indian college students",
+        "costEstimate": {
+          "toolName": "Cost Estimator",
+          "whyNeeded": "Estimates MVP cost and chooses a budget-friendly tech plan instead of blindly suggesting expensive features.",
+          "mvpCostEstimate": "₹15,000 - ₹60,000",
+          "monthlyOperatingCost": "₹1,000 - ₹6,000",
+          "freeAlternatives": [
+            "Vercel/Netlify free hosting",
+            "Supabase free tier",
+            "Google Forms for early validation",
+            "Canva for pitch assets"
+          ],
+          "suggestedTechStack": [
+            "HTML/CSS/JS or React",
+            "Node.js + Express",
+            "Supabase/MongoDB",
+            "Groq/Gemini API",
+            "Razorpay for payments"
+          ],
+          "note": "For Fitness, start with a landing page + waitlist + one core AI feature."
+        },
+        "risks": [
+          "Competition from established fitness brands",
+          "Technical challenges in developing AI-powered features",
+          "Limited budget for marketing and user acquisition"
+        ],
+        "pivotSuggestion": "Focus on developing a core AI feature that provides personalized workouts or nutrition plans, and prioritize user acquisition through social media marketing",
+        "investorReview": "The startup has a clear problem, target audience, and solution. However, the competition from established fitness brands and technical challenges in developing AI-powered features are significant risks. The startup should focus on developing a core AI feature and prioritize user acquisition through social media marketing.",
+        "pitchDeck": [
+          {
+            "title": "Problem",
+            "content": "Lack of affordable, localized, and beginner-friendly fitness solutions for Indian college students"
+          },
+          {
+            "title": "Solution",
+            "content": "An AI-powered fitness app that offers personalized workouts, nutrition plans, and motivation for Indian college students"
+          },
+          {
+            "title": "Target Market",
+            "content": "College students in India"
+          },
+          {
+            "title": "Product",
+            "content": "[object Object], [object Object], [object Object]"
+          },
+          {
+            "title": "Competition",
+            "content": "Existing tools are either costly, generic or not localized."
+          },
+          {
+            "title": "Revenue Model",
+            "content": "Freemium model with in-app purchases for premium features and personalized coaching"
+          },
+          {
+            "title": "Go-To-Market",
+            "content": "Social media marketing, influencer partnerships, and content marketing to reach Indian college students"
+          },
+          {
+            "title": "Roadmap",
+            "content": "MVP → beta users → feedback → premium launch."
+          }
+        ]
+      },
+      "pitchDeck": [
+        {
+          "title": "Problem",
+          "content": "Lack of affordable, localized, and beginner-friendly fitness solutions for Indian college students"
+        },
+        {
+          "title": "Solution",
+          "content": "An AI-powered fitness app that offers personalized workouts, nutrition plans, and motivation for Indian college students"
+        },
+        {
+          "title": "Target Market",
+          "content": "College students in India"
+        },
+        {
+          "title": "Product",
+          "content": "[object Object], [object Object], [object Object]"
+        },
+        {
+          "title": "Competition",
+          "content": "Existing tools are either costly, generic or not localized."
+        },
+        {
+          "title": "Revenue Model",
+          "content": "Freemium model with in-app purchases for premium features and personalized coaching"
+        },
+        {
+          "title": "Go-To-Market",
+          "content": "Social media marketing, influencer partnerships, and content marketing to reach Indian college students"
+        },
+        {
+          "title": "Roadmap",
+          "content": "MVP → beta users → feedback → premium launch."
+        }
+      ]
+    },
+    {
       "id": "5c158b91-d260-4a1c-9da7-20d9ffe378ca",
       "date": "2026-06-29T10:41:11.297Z",
       "startupIdea": "ai fitness app for clg students",
