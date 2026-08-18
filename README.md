@@ -13,13 +13,13 @@ Users can provide details such as their startup idea, budget, target audience, i
 ### 🏠 Dashboard
 
 <p align="center">
-  <img src="Screenshots/Dashboard.png" width="90%" alt="LaunchMate AI Dashboard">
+  <img src="Screenshots/Dashboard.jpeg" width="90%" alt="LaunchMate AI Dashboard">
 </p>
 
 ### 🚀 Create a Startup Project
 
 <p align="center">
-  <img src="Screenshots/new_project.png" width="90%" alt="LaunchMate AI New Project">
+  <img src="Screenshots/new_project.jpeg" width="90%" alt="LaunchMate AI New Project">
 </p>
 
 ### 📊 Generated Startup Report
